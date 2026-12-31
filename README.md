@@ -7,8 +7,9 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=airoreal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 <div data-importer="techs" align="left">
-where i build my applications  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo"  />
+where i build my applications  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="20" alt="androidstudio logo"  />
 </div>
+
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
